@@ -1,0 +1,20 @@
+[
+  {
+    "id": "1",
+    "user_input": "Describe this image.",
+    "image_path": "data/val/images/apple2.jpg",
+    "expected_output": "apple2"
+  },
+  {
+    "id": "2",
+    "user_input": "Describe this image.",
+    "image_path": "data/val/images/bike2.jpg",
+    "expected_output": "bike2"
+  },
+  {
+    "id": "3",
+    "user_input": "Describe this image.",
+    "image_path": "data/val/images/car.jpg",
+    "expected_output": "car"
+  }
+]
